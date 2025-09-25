@@ -1,0 +1,2 @@
+AKIA[A-Z0-9]{16}==>***REMOVED***
+aws_secret_access_key.*==>***REMOVED***
